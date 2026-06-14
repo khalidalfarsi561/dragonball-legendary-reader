@@ -1,0 +1,68 @@
+# ============================================
+# Node.js / Nuxt / Frontend
+# ============================================
+node_modules/
+.nuxt/
+.output/
+dist/
+.cache/
+*.tsbuildinfo
+
+# ============================================
+# Go / Backend
+# ============================================
+backend/pb_data/
+backend/pb_public/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+tmp/
+
+# ============================================
+# Environment Variables (DO NOT COMMIT)
+# ============================================
+.env
+.env.local
+.env.production
+.env.development
+*.env.local
+backend/.env
+
+# ============================================
+# IDE & Editor
+# ============================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# ============================================
+# Logs & Debug
+# ============================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================================
+# OS Files
+# ============================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ============================================
+# PocketBase runtime data
+# ============================================
+**/pb_data/**
+!backend/pb_migrations/
+!backend/pb_hooks/
